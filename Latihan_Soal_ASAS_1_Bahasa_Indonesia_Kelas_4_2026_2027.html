@@ -1,0 +1,1126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Latihan Soal ASAS 1 - Bahasa Indonesia Kelas IV</title>
+<style>
+  :root {
+    --primary: #7c3aed;
+    --primary-dark: #6d28d9;
+    --secondary: #0ea5e9;
+    --accent: #f59e0b;
+    --success: #059669;
+    --success-bg: #d1fae5;
+    --danger: #dc2626;
+    --danger-bg: #fee2e2;
+    --card: #ffffff;
+    --text: #1e293b;
+    --muted: #64748b;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+  body {
+    background: linear-gradient(135deg, #ede9fe 0%, #e0f2fe 50%, #fef3c7 100%);
+    min-height: 100vh;
+    color: var(--text);
+    padding-bottom: 92px;
+  }
+  .container { max-width: 820px; margin: 0 auto; padding: 14px; }
+
+  /* Hero Card */
+  .hero-card {
+    background: linear-gradient(135deg, #5b21b6 0%, #7c3aed 55%, #0284c7 100%);
+    color: #fff;
+    border-radius: 22px;
+    padding: 24px 18px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(124, 58, 237, 0.28);
+    margin-bottom: 18px;
+    border: 3px solid #fff;
+  }
+  .hero-badge {
+    display: inline-block;
+    background: #fef08a;
+    color: #4c1d95;
+    font-weight: 800;
+    font-size: 0.78rem;
+    padding: 4px 14px;
+    border-radius: 999px;
+    letter-spacing: 0.8px;
+    margin-bottom: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  }
+  .hero-title { font-size: 1.42rem; font-weight: 900; line-height: 1.25; letter-spacing: 0.5px; text-shadow: 0 2px 4px rgba(0,0,0,0.2); }
+  .hero-sub { font-size: 1.04rem; font-weight: 800; margin-top: 8px; color: #fef08a; }
+  .hero-year { font-size: 0.9rem; margin-top: 4px; opacity: 0.95; font-weight: 600; }
+
+  /* Card */
+  .card {
+    background: var(--card);
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.08);
+    border: 2px solid #ddd6fe;
+    margin-bottom: 16px;
+  }
+
+  /* Login Form */
+  .form-group { margin-bottom: 16px; }
+  .form-label { display: block; font-weight: 700; margin-bottom: 6px; color: #334155; font-size: 0.98rem; }
+  .form-input {
+    width: 100%;
+    padding: 13px 16px;
+    border: 2px solid #cbd5e1;
+    border-radius: 14px;
+    font-size: 1rem;
+    transition: all 0.2s;
+    background: #f8fafc;
+  }
+  .form-input:focus { outline: none; border-color: var(--primary); background: #fff; box-shadow: 0 0 0 4px rgba(124, 58, 237, 0.15); }
+  .info-pills { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 16px 0; }
+  .pill { background: #f5f3ff; border: 1.5px solid #c4b5fd; color: #5b21b6; padding: 6px 12px; border-radius: 12px; font-size: 0.85rem; font-weight: 700; }
+
+  /* Buttons */
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    border: none; border-radius: 14px; padding: 13px 18px;
+    font-size: 0.98rem; font-weight: 800; cursor: pointer;
+    transition: transform 0.12s, box-shadow 0.12s, background 0.2s;
+    user-select: none;
+  }
+  .btn:active { transform: scale(0.97); }
+  .btn-primary { background: linear-gradient(135deg, #5b21b6, #7c3aed); color: #fff; box-shadow: 0 4px 12px rgba(124,58,237,0.3); width: 100%; font-size: 1.06rem; }
+  .btn-success { background: linear-gradient(135deg, #059669, #10b981); color: #fff; box-shadow: 0 4px 12px rgba(16,185,129,0.3); }
+  .btn-warning { background: linear-gradient(135deg, #d97706, #f59e0b); color: #fff; box-shadow: 0 4px 12px rgba(245,158,11,0.3); }
+  .btn-danger { background: linear-gradient(135deg, #dc2626, #ef4444); color: #fff; box-shadow: 0 4px 12px rgba(239,68,68,0.3); }
+  .btn-outline { background: #fff; color: #334155; border: 2px solid #cbd5e1; }
+  .btn-sm { padding: 8px 13px; font-size: 0.86rem; border-radius: 10px; }
+
+  /* Sticky Top Bar */
+  .top-bar {
+    position: sticky; top: 8px; z-index: 40;
+    background: rgba(255,255,255,0.96); backdrop-filter: blur(8px);
+    border-radius: 16px; padding: 10px 14px;
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08); border: 2px solid #ddd6fe;
+    margin-bottom: 14px;
+  }
+  .timer-box {
+    background: #fef3c7; color: #b45309; border: 2px solid #fcd34d;
+    padding: 6px 12px; border-radius: 12px; font-weight: 900; font-size: 0.96rem;
+    display: flex; align-items: center; gap: 5px; font-variant-numeric: tabular-nums;
+  }
+  .timer-box.urgent { background: #fee2e2; color: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 50% { opacity: 0.7; } }
+
+  /* Question Meta */
+  .q-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; padding-bottom: 10px; border-bottom: 2px dashed #e2e8f0; }
+  .q-num-badge { background: #6d28d9; color: #fff; font-weight: 800; padding: 5px 14px; border-radius: 999px; font-size: 0.94rem; }
+  .q-type-badge { background: #e0f2fe; color: #0369a1; font-weight: 700; padding: 4px 12px; border-radius: 999px; font-size: 0.82rem; }
+  .q-elem-badge { background: #fef3c7; color: #b45309; font-weight: 700; padding: 4px 10px; border-radius: 999px; font-size: 0.8rem; }
+
+  .q-text { font-size: 1.04rem; line-height: 1.65; color: #0f172a; font-weight: 600; margin-bottom: 14px; }
+  .stimulus-box {
+    background: #f8fafc; border: 2px solid #e2e8f0; border-radius: 16px;
+    padding: 14px; margin-bottom: 14px;
+  }
+  .reading-box {
+    background: #fffbeb; border: 2px solid #fde68a; border-radius: 14px;
+    padding: 13px 15px; text-align: left;
+    font-size: 0.97rem; line-height: 1.62; color: #1e293b;
+  }
+  .dict-box {
+    background: #f0f9ff; border: 2px solid #7dd3fc; border-radius: 14px;
+    padding: 12px 15px; font-family: Georgia, serif;
+    font-size: 0.98rem; line-height: 1.55; color: #0c4a6e;
+  }
+  .cursive-preview {
+    font-family: 'Brush Script MT', 'Segoe Script', 'Comic Sans MS', cursive;
+    font-size: 1.35rem;
+    color: #4c1d95;
+    background: #f5f3ff;
+    border: 2px dashed #a78bfa;
+    border-radius: 12px;
+    padding: 10px 14px;
+    margin-top: 8px;
+    min-height: 48px;
+    letter-spacing: 0.5px;
+  }
+
+  /* Options PG */
+  .options-list { display: flex; flex-direction: column; gap: 10px; }
+  .option-item {
+    display: flex; align-items: flex-start; gap: 12px;
+    padding: 13px 15px; border: 2px solid #cbd5e1; border-radius: 15px;
+    background: #fff; cursor: pointer; transition: all 0.15s;
+  }
+  .option-item:hover { border-color: #a78bfa; background: #f5f3ff; }
+  .option-item.selected { border-color: #6d28d9; background: #ede9fe; box-shadow: 0 3px 10px rgba(109,40,217,0.12); }
+  .option-item.correct-opt { border-color: #10b981 !important; background: #d1fae5 !important; }
+  .option-item.wrong-opt { border-color: #ef4444 !important; background: #fee2e2 !important; }
+  .opt-marker {
+    min-width: 34px; height: 34px; border-radius: 10px;
+    background: #f1f5f9; color: #334155; font-weight: 800;
+    display: flex; align-items: center; justify-content: center; font-size: 0.98rem;
+    border: 1.5px solid #cbd5e1;
+  }
+  .option-item.selected .opt-marker { background: #6d28d9; color: #fff; border-color: #6d28d9; }
+  .opt-label-text { font-size: 0.99rem; line-height: 1.48; font-weight: 600; padding-top: 4px; flex: 1; }
+
+  /* Text Inputs for Isian / Uraian */
+  .input-boxes-wrap { display: flex; flex-direction: column; gap: 12px; }
+  .sub-input-group { background: #f8fafc; padding: 12px; border-radius: 14px; border: 1.5px solid #cbd5e1; }
+  .sub-input-label { font-size: 0.94rem; font-weight: 700; color: #5b21b6; margin-bottom: 6px; display: block; }
+  .answer-input, .answer-textarea {
+    width: 100%; padding: 11px 14px; border: 2px solid #94a3b8; border-radius: 12px;
+    font-size: 1rem; font-weight: 600; background: #fff;
+  }
+  .answer-textarea { min-height: 76px; resize: vertical; line-height: 1.45; }
+  .answer-input:focus, .answer-textarea:focus { outline: none; border-color: #6d28d9; box-shadow: 0 0 0 3px rgba(109,40,217,0.15); }
+
+  /* Feedback Box */
+  .feedback-box {
+    margin-top: 16px; border-radius: 16px; padding: 15px 16px;
+    border-width: 2.5px; border-style: solid; animation: fadeIn 0.25s ease;
+  }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+  .feedback-correct { background: var(--success-bg); border-color: var(--success); color: #065f46; }
+  .feedback-wrong { background: var(--danger-bg); border-color: var(--danger); color: #991b1b; }
+  .feedback-title { font-size: 1.1rem; font-weight: 900; margin-bottom: 6px; display: flex; align-items: center; gap: 8px; }
+  .feedback-exp { font-size: 0.95rem; line-height: 1.55; color: #1e293b; background: rgba(255,255,255,0.88); padding: 11px 13px; border-radius: 10px; margin-top: 6px; }
+
+  /* Bottom Navigation */
+  .bottom-nav {
+    position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
+    background: #ffffff; border-top: 2px solid #e2e8f0;
+    padding: 10px 14px; box-shadow: 0 -4px 16px rgba(0,0,0,0.08);
+  }
+  .bottom-nav-inner { max-width: 820px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
+
+  /* Map Grid */
+  .map-grid {
+    display: grid; grid-template-columns: repeat(8, 1fr); gap: 7px; margin-top: 10px;
+  }
+  @media (max-width: 480px) { .map-grid { grid-template-columns: repeat(5, 1fr); } }
+  .map-btn {
+    aspect-ratio: 1; border-radius: 10px; border: 2px solid #cbd5e1;
+    background: #fff; font-weight: 800; font-size: 0.9rem; cursor: pointer;
+    display: flex; align-items: center; justify-content: center; color: #334155;
+  }
+  .map-btn.active { border-color: #6d28d9; box-shadow: 0 0 0 3px rgba(109,40,217,0.25); }
+  .map-btn.answered-correct { background: #10b981; color: #fff; border-color: #059669; }
+  .map-btn.answered-wrong { background: #ef4444; color: #fff; border-color: #dc2626; }
+
+  /* Modal */
+  .modal-backdrop {
+    position: fixed; inset: 0; background: rgba(15, 23, 42, 0.65);
+    display: none; align-items: center; justify-content: center; z-index: 100; padding: 16px;
+  }
+  .modal-backdrop.show { display: flex; }
+  .modal-box {
+    background: #fff; border-radius: 22px; max-width: 420px; width: 100%;
+    padding: 24px 20px; text-align: center; box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+    border: 3px solid #fde68a;
+  }
+  .modal-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 20px; }
+
+  /* Result Screen */
+  .score-circle {
+    width: 142px; height: 142px; border-radius: 50%;
+    background: linear-gradient(135deg, #5b21b6, #0284c7);
+    color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    margin: 14px auto; border: 6px solid #fef08a; box-shadow: 0 10px 25px rgba(91,33,182,0.3);
+  }
+  .score-val { font-size: 2.5rem; font-weight: 900; line-height: 1; }
+  .score-lbl { font-size: 0.85rem; font-weight: 700; opacity: 0.92; margin-top: 4px; }
+  .stat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 16px 0; }
+  .stat-box { padding: 14px; border-radius: 16px; text-align: center; font-weight: 800; }
+  .stat-correct { background: #d1fae5; color: #065f46; border: 2px solid #6ee7b7; }
+  .stat-wrong { background: #fee2e2; color: #991b1b; border: 2px solid #fca5a5; }
+  .hidden { display: none !important; }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <!-- HERO HEADER -->
+  <div class="hero-card">
+    <div class="hero-badge">ASESMEN SUMATIF AKHIR SEMESTER 1</div>
+    <div class="hero-title">
+      APLIKASI SEDERHANA<br>
+      LATIHAN SOAL ASAS 1<br>
+      SEKOLAH DASAR
+    </div>
+    <div class="hero-sub">Kelas : IV (Empat) • Bahasa Indonesia</div>
+    <div class="hero-year">Tahun Ajaran 2026/2027</div>
+  </div>
+
+  <!-- SCREEN 1: IDENTITAS -->
+  <div id="screen-start" class="card">
+    <h2 style="text-align:center; color:#5b21b6; margin-bottom:6px; font-size:1.25rem;">Data Peserta Latihan</h2>
+    <p style="text-align:center; color:#64748b; font-size:0.92rem; margin-bottom:16px;">Isi nama lengkap dan kelasmu sebelum memulai latihan soal.</p>
+
+    <div class="info-pills">
+      <span class="pill">📚 40 Soal (20 PG, 15 Isian, 5 Uraian)</span>
+      <span class="pill">⏱️ Waktu 120 Menit</span>
+      <span class="pill">🔊 Efek Suara Otomatis</span>
+    </div>
+
+    <div class="form-group">
+      <label class="form-label" for="input-nama">Nama Lengkap :</label>
+      <input type="text" id="input-nama" class="form-input" placeholder="Ketik nama lengkapmu di sini..." autocomplete="off">
+    </div>
+    <div class="form-group">
+      <label class="form-label" for="input-kelas">Kelas :</label>
+      <input type="text" id="input-kelas" class="form-input" value="IV" placeholder="Contoh: IV A / IV B" autocomplete="off">
+    </div>
+    <p id="start-error" style="color:#dc2626; font-weight:700; font-size:0.9rem; margin-bottom:12px; display:none;">⚠️ Harap isi Nama Lengkap dan Kelas terlebih dahulu!</p>
+    <button class="btn btn-primary" onclick="startQuiz()">🚀 Mulai Mengerjakan Soal</button>
+  </div>
+
+  <!-- SCREEN 2: EXAM -->
+  <div id="screen-exam" class="hidden">
+    <div class="top-bar">
+      <div>
+        <div id="disp-student" style="font-weight:800; font-size:0.9rem; color:#1e293b;">Siswa</div>
+        <div id="disp-progress" style="font-size:0.8rem; color:#64748b; font-weight:700;">Terjawab: 0 / 40</div>
+      </div>
+      <div style="display:flex; align-items:center; gap:6px;">
+        <button class="btn btn-outline btn-sm" onclick="toggleMap()">🗺️ Peta Soal</button>
+        <div id="timer-display" class="timer-box">⏱️ 02:00:00</div>
+      </div>
+    </div>
+
+    <!-- Collapsible Question Map -->
+    <div id="question-map-card" class="card hidden" style="padding:14px;">
+      <div style="display:flex; justify-content:space-between; align-items:center;">
+        <strong style="color:#5b21b6; font-size:0.95rem;">Peta Nomor Soal (1 – 40)</strong>
+        <button class="btn btn-sm btn-outline" onclick="toggleMap()">Tutup ✕</button>
+      </div>
+      <div style="display:flex; gap:12px; flex-wrap:wrap; font-size:0.78rem; margin-top:6px; font-weight:700;">
+        <span style="color:#059669;">■ Benar</span>
+        <span style="color:#dc2626;">■ Salah</span>
+        <span style="color:#64748b;">□ Belum Dijawab</span>
+      </div>
+      <div id="map-grid" class="map-grid"></div>
+    </div>
+
+    <!-- Question Container -->
+    <div id="question-card" class="card"></div>
+  </div>
+
+  <!-- SCREEN 3: RESULT -->
+  <div id="screen-result" class="card hidden">
+    <h2 style="text-align:center; color:#5b21b6; font-size:1.35rem;">🎉 Hasil Latihan ASAS 1</h2>
+    <p id="res-identity" style="text-align:center; font-weight:700; color:#475569; margin-top:4px;"></p>
+
+    <div class="score-circle">
+      <div class="score-val" id="res-score">0</div>
+      <div class="score-lbl">NILAI AKHIR</div>
+    </div>
+
+    <div class="stat-grid">
+      <div class="stat-box stat-correct">
+        <div style="font-size:1.6rem;" id="res-correct">0</div>
+        <div>Jawaban Benar</div>
+      </div>
+      <div class="stat-box stat-wrong">
+        <div style="font-size:1.6rem;" id="res-wrong">0</div>
+        <div>Jawaban Salah</div>
+      </div>
+    </div>
+
+    <div style="display:flex; flex-direction:column; gap:10px; margin-top:14px;">
+      <button class="btn btn-primary" onclick="toggleFullReview()">📖 Lihat Pembahasan Lengkap Seluruh Soal</button>
+      <button class="btn btn-outline" onclick="location.reload()">🔄 Ulangi Latihan Dari Awal</button>
+    </div>
+
+    <div id="full-review-container" class="hidden" style="margin-top:20px; border-top:2px dashed #cbd5e1; padding-top:16px;"></div>
+  </div>
+</div>
+
+<!-- BOTTOM NAVIGATION -->
+<div id="bottom-nav" class="bottom-nav hidden">
+  <div class="bottom-nav-inner">
+    <button id="btn-prev" class="btn btn-outline" onclick="prevQuestion()">⬅️ Sebelumnya</button>
+    <button id="btn-finish" class="btn btn-danger" onclick="openConfirmModal()">🏁 Selesai</button>
+    <button id="btn-next" class="btn btn-primary" onclick="nextQuestion()">Berikutnya ➡️</button>
+  </div>
+</div>
+
+<!-- CONFIRMATION MODAL -->
+<div id="confirm-modal" class="modal-backdrop">
+  <div class="modal-box">
+    <div style="font-size:2.6rem; margin-bottom:8px;">🤔</div>
+    <h3 style="color:#1e293b; font-size:1.15rem; line-height:1.4;">Apakah anda yakin akan mengumpulkan jawaban?</h3>
+    <p id="modal-unanswered-info" style="color:#64748b; font-size:0.9rem; margin-top:8px;"></p>
+    <div class="modal-actions">
+      <button class="btn btn-warning" onclick="closeConfirmModal()">Teliti Jawaban Lagi</button>
+      <button class="btn btn-success" onclick="submitQuiz()">Yakin</button>
+    </div>
+  </div>
+</div>
+
+<script>
+// Web Audio API Synthesizer (No external audio files)
+const AudioCtx = window.AudioContext || window.webkitAudioContext;
+let audioCtx = null;
+function playSound(isCorrect) {
+  try {
+    if (!audioCtx) audioCtx = new AudioCtx();
+    if (audioCtx.state === 'suspended') audioCtx.resume();
+    const now = audioCtx.currentTime;
+    if (isCorrect) {
+      [523.25, 659.25, 783.99, 1046.50].forEach((freq, idx) => {
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = 'triangle';
+        osc.frequency.setValueAtTime(freq, now + idx * 0.08);
+        gain.gain.setValueAtTime(0.22, now + idx * 0.08);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.08 + 0.28);
+        osc.connect(gain); gain.connect(audioCtx.destination);
+        osc.start(now + idx * 0.08); osc.stop(now + idx * 0.08 + 0.29);
+      });
+    } else {
+      [300, 220].forEach((freq, idx) => {
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = 'sawtooth';
+        osc.frequency.setValueAtTime(freq, now + idx * 0.16);
+        gain.gain.setValueAtTime(0.18, now + idx * 0.16);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.16 + 0.28);
+        osc.connect(gain); gain.connect(audioCtx.destination);
+        osc.start(now + idx * 0.16); osc.stop(now + idx * 0.16 + 0.29);
+      });
+    }
+  } catch (e) {}
+}
+
+// 40 Soal Presisi Mengikuti Kisi-Kisi Bahasa Indonesia Kelas 4 (2026/2027)
+const questions = [
+  // === PILIHAN GANDA (Nomor 1 - 20) ===
+  {
+    num: 1, type: 'PG', element: 'Membaca & Memirsa', topic: 'Teks Narasi (Hubungan Sebab-Akibat)',
+    text: `Bacalah kutipan teks narasi berikut dengan cermat! Hubungan sebab-akibat yang tepat berdasarkan peristiwa dalam cerita tersebut adalah ....`,
+    stimulus: `<div class="reading-box">Hujan deras mengguyur Desa Sukamaju sejak sore hingga malam hari. Akibatnya, air sungai meluap dan menggenangi jalanan serta halaman rumah warga. Keesokan paginya, warga bergotong royong membersihkan lumpur yang terbawa banjir.</div>`,
+    options: [
+      `Warga membersihkan lumpur sehingga turun hujan deras`,
+      `Hujan deras yang turun terus-menerus menyebabkan air sungai meluap dan menggenangi permukiman`,
+      `Air sungai meluap karena warga bergotong royong di pagi hari`,
+      `Jalanan desa tergenang air karena cuaca sangat cerah sepanjang malam`
+    ],
+    answer: 1,
+    explanation: `Penyebab peristiwa adalah hujan deras sejak sore hingga malam, sedangkan akibatnya adalah air sungai meluap dan menggenangi jalanan serta halaman rumah warga.`
+  },
+  {
+    num: 2, type: 'PG', element: 'Membaca & Memirsa', topic: 'Teks Narasi (Nilai dan Pesan)',
+    text: `Bacalah kutipan cerita berikut! Pesan atau nilai keteladanan yang terkandung dalam tindakan Bima adalah ....`,
+    stimulus: `<div class="reading-box">Saat istirahat, Bima menemukan dompet terjatuh di dekat kantin sekolah. Di dalamnya terdapat uang saku dan kartu pelajar milik kakak kelas. Tanpa ragu, Bima segera menyerahkan dompet tersebut kepada guru piket agar dikembalikan kepada pemiliknya.</div>`,
+    options: [
+      `Kita harus berhati-hati saat jajan di kantin sekolah`,
+      `Kejujuran dan tanggung jawab harus diutamakan dengan mengembalikan barang yang bukan milik kita`,
+      `Kartu pelajar selalu disimpan di dalam saku baju`,
+      `Menemukan barang hilang sebaiknya disimpan sendiri`
+    ],
+    answer: 1,
+    explanation: `Tindakan Bima menyerahkan dompet temuannya kepada guru piket mencerminkan nilai kejujuran dan tanggung jawab.`
+  },
+  {
+    num: 3, type: 'PG', element: 'Membaca & Memirsa', topic: 'Kalimat Transitif dan Intransitif',
+    text: `Perhatikan empat kalimat berikut:<br>
+    (1) Adik menangis tersedu-sedu di kamar.<br>
+    (2) Ibu menyiram tanaman anggrek di teras.<br>
+    (3) Burung-burung berkicau pada pagi hari.<br>
+    (4) Kakak merapikan buku pelajaran di meja.<br><br>
+    Pasangan kalimat yang merupakan <b>kalimat transitif</b> (memerlukan objek) ditunjukkan oleh nomor ....`,
+    options: [
+      `(1) dan (2)`,
+      `(1) dan (3)`,
+      `(2) dan (4)`,
+      `(3) dan (4)`
+    ],
+    answer: 2,
+    explanation: `Kalimat (2) memiliki objek <i>tanaman anggrek</i> dan kalimat (4) memiliki objek <i>buku pelajaran</i>, sehingga keduanya termasuk kalimat transitif.`
+  },
+  {
+    num: 4, type: 'PG', element: 'Membaca & Memirsa', topic: 'Penggunaan Kamus',
+    text: `Rani ingin mencari arti kata <b>"ekosistem"</b> di dalam Kamus Besar Bahasa Indonesia (KBBI) cetak. Tahapan pencarian lema secara alfabetis yang paling tepat adalah ....`,
+    options: [
+      `Membuka bagian huruf <b>E</b>, lalu mencari urutan huruf kedua <b>ek-</b> hingga menemukan kata <i>ekosistem</i>`,
+      `Membuka halaman paling belakang kamus karena semua istilah sains berada di lampiran`,
+      `Mencari pada bagian huruf <b>S</b> sesuai suku kata akhirnya`,
+      `Membuka kamus secara acak dari halaman pertama hingga terakhir`
+    ],
+    answer: 0,
+    explanation: `Pencarian lema dalam kamus cetak dilakukan secara alfabetis berdasarkan huruf pertama (<b>E</b>), dilanjutkan huruf kedua (<b>K</b>), ketiga (<b>O</b>), dan seterusnya.`
+  },
+  {
+    num: 5, type: 'PG', element: 'Membaca & Memirsa', topic: 'Kelas Kata',
+    text: `Perhatikan petikan entri kamus berikut:<br>
+    <div class="dict-box" style="margin:8px 0;"><b>ramah</b> /ra·mah/ <i>a</i> baik hati dan menarik budi bahasanya; manis tutur kata dan sikapnya</div>
+    Berdasarkan tanda kelas kata (<i>a</i>) pada petikan kamus tersebut, kata <b>ramah</b> termasuk ke dalam kelas kata ....`,
+    options: [
+      `Kata benda (nomina / <i>n</i>)`,
+      `Kata kerja (verba / <i>v</i>)`,
+      `Kata sifat (adjektiva / <i>a</i>)`,
+      `Kata bilangan (numeralia / <i>num</i>)`
+    ],
+    answer: 2,
+    explanation: `Dalam KBBI, singkatan huruf miring <i><b>a</b></i> menandakan kelas kata <b>adjektiva (kata sifat)</b>.`
+  },
+  {
+    num: 6, type: 'PG', element: 'Membaca & Memirsa', topic: 'Ide Pokok Paragraf',
+    text: `Bacalah teks informatif berikut! Ide pokok paragraf tersebut adalah ....`,
+    stimulus: `<div class="reading-box">Sampah plastik membutuhkan waktu ratusan tahun untuk terurai secara alami di dalam tanah. Jika dibuang sembarangan ke sungai, plastik dapat menyumbat aliran air dan memicu banjir. Selain itu, sampah plastik yang terbawa ke laut membahayakan keselamatan hewan-hewan laut.</div>`,
+    options: [
+      `Hewan laut sangat menyukai makanan di sekitar pantai`,
+      `Dampak buruk sampah plastik bagi lingkungan tanah, sungai, dan laut`,
+      `Cara mendaur ulang botol plastik menjadi pot tanaman`,
+      `Semua jenis sampah dapat terurai dalam beberapa hari`
+    ],
+    answer: 1,
+    explanation: `Seluruh kalimat dalam paragraf menjelaskan dampak negatif sampah plastik terhadap tanah, aliran sungai, dan ekosistem laut.`
+  },
+  {
+    num: 7, type: 'PG', element: 'Membaca & Memirsa', topic: 'Informasi Pendukung',
+    text: `Bacalah paragraf berikut! Informasi pendukung yang menjelaskan gagasan utama tentang <b>manfaat sarapan pagi bagi siswa</b> adalah ....`,
+    stimulus: `<div class="reading-box">Sarapan pagi sangat penting sebelum berangkat ke sekolah. Makanan bergizi di pagi hari memberi energi yang cukup agar tubuh tidak mudah lemas. Selain itu, sarapan membantu otak lebih fokus dan berkonsentrasi saat mengikuti pelajaran di kelas.</div>`,
+    options: [
+      `Siswa berangkat ke sekolah menggunakan sepeda`,
+      `Sarapan memberi energi cukup dan membantu otak lebih fokus saat belajar`,
+      `Pelajaran di kelas dimulai tepat pukul tujuh pagi`,
+      `Kantin sekolah menjual berbagai jenis minuman dingin`
+    ],
+    answer: 1,
+    explanation: `Kalimat kedua dan ketiga berisi informasi pendukung (memberi energi & membantu konsentrasi) yang menjelaskan kalimat utama tentang pentingnya sarapan pagi.`
+  },
+  {
+    num: 8, type: 'PG', element: 'Membaca & Memirsa', topic: 'Isi Teks Informasi',
+    text: `Bacalah dua paragraf teks informatif berikut! Informasi yang diperoleh dari <b>paragraf kedua</b> adalah ....`,
+    stimulus: `<div class="reading-box">
+      <strong>Paragraf 1:</strong> Energi surya adalah energi yang berasal dari sinar matahari. Energi ini bersifat terbarukan dan tidak akan habis meskipun digunakan setiap hari.<br><br>
+      <strong>Paragraf 2:</strong> Pemanfaatan energi surya dapat dilakukan menggunakan panel surya yang dipasang di atap rumah. Panel tersebut mengubah cahaya matahari menjadi energi listrik untuk menyalakan lampu dan peralatan rumah tangga.
+    </div>`,
+    options: [
+      `Pengertian energi surya sebagai energi terbarukan`,
+      `Cara kerja panel surya mengubah cahaya matahari menjadi listrik untuk rumah tangga`,
+      `Daftar harga lampu hemat energi di toko elektronik`,
+      `Bahaya sinar matahari pada siang hari yang terik`
+    ],
+    answer: 1,
+    explanation: `Paragraf kedua secara khusus menjelaskan cara pemanfaatan panel surya di atap rumah untuk mengubah cahaya matahari menjadi listrik.`
+  },
+  {
+    num: 9, type: 'PG', element: 'Membaca & Memirsa', topic: 'Makna Kata (Homonim)',
+    text: `Perhatikan dua kalimat berikut:<br>
+    (1) Ibu membeli buah <b>apel</b> merah di pasar.<br>
+    (2) Seluruh siswa mengikuti kegiatan <b>apel</b> pagi di halaman sekolah.<br><br>
+    Perbedaan makna kata <b>apel</b> pada kedua kalimat tersebut secara berurutan adalah ....`,
+    options: [
+      `Nama upacara singkat di lapangan dan nama jenis sayuran`,
+      `Nama jenis buah dan upacara wajib/kumpul pagi di lapangan`,
+      `Nama alat tulis dan kegiatan olahraga bersama`,
+      `Nama hewan peliharaan dan kegiatan belajar di kelas`
+    ],
+    answer: 1,
+    explanation: `Kata <b>apel</b> merupakan homonim: pada kalimat (1) bermakna nama buah, sedangkan pada kalimat (2) bermakna upacara/kumpul resmi di lapangan.`
+  },
+  {
+    num: 10, type: 'PG', element: 'Menulis', topic: 'Imbuhan me-',
+    text: `Perhatikan kalimat-kalimat berikut:<br>
+    (1) Ayah <b>memotong</b> rumput di halaman belakang.<br>
+    (2) Bibi <b>memasak</b> sayur bayam untuk makan siang.<br>
+    (3) Adik <b>melihat</b> pelangi setelah hujan reda.<br>
+    (4) Kakak <b>menyapu</b> lantai teras setiap pagi.<br><br>
+    Kata berimbuhan <b>me-</b> yang mengalami <b>peluluhan huruf awal kata dasarnya</b> (k, p, t, s) terdapat pada nomor ....`,
+    options: [
+      `(1) dan (2)`,
+      `(2) dan (3)`,
+      `(1) dan (4)`,
+      `(3) dan (4)`
+    ],
+    answer: 2,
+    explanation: `<i>me- + potong → <b>memotong</b></i> (huruf p luluh) dan <i>me- + sapu → <b>menyapu</b></i> (huruf s luluh). Kata dasar <i>masak</i> dan <i>lihat</i> tidak diawali k, p, t, s.`
+  },
+  {
+    num: 11, type: 'PG', element: 'Menulis', topic: 'Imbuhan ber-',
+    text: `Perhatikan kalimat berikut:<br>
+    <i>"Siswa kelas IV <b>bersepeda</b> bersama menuju taman kota pada hari Minggu."</i><br><br>
+    Makna atau fungsi imbuhan <b>ber-</b> pada kata <b>bersepeda</b> adalah ....`,
+    options: [
+      `Mempunyai atau memiliki sepeda baru`,
+      `Menggunakan atau mengendarai sepeda`,
+      `Membuat sepeda di bengkel`,
+      `Menghitung jumlah sepeda`
+    ],
+    answer: 1,
+    explanation: `Imbuhan <b>ber-</b> yang melekat pada kata benda alat transportasi (<i>bersepeda, bermobil</i>) bermakna <b>menggunakan / mengendarai</b>.`
+  },
+  {
+    num: 12, type: 'PG', element: 'Membaca & Memirsa', topic: 'Teks Diskusi',
+    text: `Bacalah kutipan teks diskusi berikut! Bagian yang menunjukkan adanya <b>perbedaan pendapat (sudut pandang kontra)</b> adalah ....`,
+    stimulus: `<div class="reading-box">Sebagian siswa setuju membawa bekal makanan dari rumah karena lebih sehat, hemat, dan terjamin kebersihannya. Namun, sebagian siswa lainnya berpendapat bahwa membeli makanan di kantin lebih praktis karena orang tua tidak perlu repot menyiapkan bekal di pagi hari.</div>`,
+    options: [
+      `Semua siswa wajib membawa bekal setiap hari`,
+      `Namun, sebagian siswa lainnya berpendapat bahwa membeli makanan di kantin lebih praktis`,
+      `Kantin sekolah menjual makanan yang kurang sehat`,
+      `Orang tua selalu menyiapkan bekal pada malam hari`
+    ],
+    answer: 1,
+    explanation: `Kalimat yang diawali konjungsi pertentangan <i>"Namun, sebagian siswa lainnya berpendapat..."</i> menunjukkan sudut pandang yang berbeda.`
+  },
+  {
+    num: 13, type: 'PG', element: 'Membaca & Memirsa', topic: 'Konjungsi Pertentangan',
+    text: `Kalimat di bawah ini yang menggunakan <b>konjungsi pertentangan</b> dengan tepat adalah ....`,
+    options: [
+      `Rina rajin belajar sehingga ia memperoleh nilai terbaik.`,
+      `Dito ingin bermain bola di lapangan, tetapi hujan turun dengan deras.`,
+      `Ibu mencuci sayuran lalu memotongnya dengan rapi.`,
+      `Sinta dan Dewi berangkat ke sekolah bersama-sama.`
+    ],
+    answer: 1,
+    explanation: `Kata penghubung <b>tetapi</b> merupakan konjungsi pertentangan yang menghubungkan dua hal yang berlawanan.`
+  },
+  {
+    num: 14, type: 'PG', element: 'Membaca & Memirsa', topic: 'Argumen dan Alasan',
+    text: `Pendapat: <i>"Membaca buku cerita setiap hari sangat bermanfaat bagi siswa sekolah dasar."</i><br><br>Alasan pendukung yang paling relevan dan kuat untuk mendukung pendapat tersebut adalah ....`,
+    options: [
+      `Buku cerita biasanya memiliki sampul berwarna merah atau biru`,
+      `Membaca buku memperkaya kosakata, melatih daya imajinasi, dan meningkatkan pemahaman bacaan`,
+      `Perpustakaan sekolah terletak di sebelah ruang guru`,
+      `Harga buku cerita di toko buku bervariasi`
+    ],
+    answer: 1,
+    explanation: `Alasan yang relevan secara langsung menjelaskan manfaat kognitif dan kebahasaan dari kebiasaan membaca buku cerita.`
+  },
+  {
+    num: 15, type: 'PG', element: 'Membaca & Memirsa', topic: 'Struktur Teks Narasi',
+    text: `Pasangan bagian <b>struktur teks narasi</b> beserta fungsinya yang paling tepat adalah ....`,
+    options: [
+      `Orientasi → berisi puncak masalah atau pertentangan antar tokoh`,
+      `Komplikasi → berisi pengenalan tokoh, latar tempat, dan waktu cerita`,
+      `Resolusi → berisi penyelesaian masalah yang dihadapi tokoh dalam cerita`,
+      `Koda → berisi daftar pustaka dan biodata penulis buku`
+    ],
+    answer: 2,
+    explanation: `Struktur teks narasi terdiri atas <b>Orientasi</b> (pengenalan), <b>Komplikasi</b> (munculnya hingga puncak masalah), dan <b>Resolusi</b> (penyelesaian masalah).`
+  },
+  {
+    num: 16, type: 'PG', element: 'Membaca & Memirsa', topic: 'Makna Kata (Homonim & Kamus)',
+    text: `Perhatikan kutipan kamus dan kalimat berikut:<br>
+    <div class="dict-box" style="margin:8px 0;">
+      <b>genting<sup>1</sup></b> <i>a</i> tegang; berbahaya; gawat<br>
+      <b>genting<sup>2</sup></b> <i>n</i> tutup atap rumah yang terbuat dari tanah liat
+    </div>
+    Kalimat: <i>"Ayah memanjat tangga untuk memperbaiki <b>genting</b> yang bocor saat hujan."</i><br><br>
+    Makna kata <b>genting</b> yang sesuai dengan konteks kalimat tersebut adalah ....`,
+    options: [
+      `Keadaan yang sangat tegang dan berbahaya`,
+      `Tutup atap rumah yang terbuat dari tanah liat`,
+      `Situasi darurat di tengah malam`,
+      `Alat untuk memanjat atap rumah`
+    ],
+    answer: 1,
+    explanation: `Konteks memperbaiki atap yang bocor menunjukkan makna <b>genting<sup>2</sup></b>, yaitu tutup atap rumah dari tanah liat.`
+  },
+  {
+    num: 17, type: 'PG', element: 'Membaca & Memirsa', topic: 'Makna Denotatif dan Konotatif',
+    text: `Kalimat di bawah ini yang menggunakan kata bermakna <b>denotatif</b> (makna sebenarnya, bukan kiasan) adalah ....`,
+    options: [
+      `Paman datang membawa <b>buah tangan</b> dari Bandung.`,
+      `Karena sombong, anak itu dijauhi sebagai <b>kambing hitam</b>.`,
+      `Ibu mengupas <b>buah mangga</b> yang baru dipetik dari kebun.`,
+      `Pemuda itu menjadi <b>bintang lapangan</b> dalam pertandingan sepak bola.`
+    ],
+    answer: 2,
+    explanation: `Kata <b>buah mangga</b> bermakna denotatif (buah mangga yang sebenarnya), sedangkan <i>buah tangan, kambing hitam,</i> dan <i>bintang lapangan</i> bermakna konotatif (kiasan).`
+  },
+  {
+    num: 18, type: 'PG', element: 'Membaca & Memirsa', topic: 'Teks Deskripsi',
+    text: `Bacalah kutipan teks deskripsi berikut! Kalimat yang menunjukkan penggambaran objek secara terperinci (melibatkan pancaindra) adalah ....`,
+    stimulus: `<div class="reading-box">(1) Kucing peliharaanku bernama Milo. (2) Bulunya berwarna putih bersih, sangat tebal, dan terasa lembut saat dibelai. (3) Milo selalu tidur di keranjang kecilnya. (4) Aku sangat menyayangi Milo.</div>`,
+    options: [
+      `Kalimat (1)`,
+      `Kalimat (2)`,
+      `Kalimat (3)`,
+      `Kalimat (4)`
+    ],
+    answer: 1,
+    explanation: `Kalimat (2) menggambarkan ciri fisik warna putih bersih, tebal, dan tekstur lembut yang dapat diamati pancaindra penglihatan dan peraba.`
+  },
+  {
+    num: 19, type: 'PG', element: 'Berbicara', topic: 'Wawancara',
+    text: `Perhatikan kutipan wawancara berikut:<br>
+    <b>Pewawancara:</b> "Sudah berapa lama Bapak menekuni usaha kerajinan bambu ini?"<br>
+    <b>Narasumber:</b> "Saya sudah menekuni usaha kerajinan anyaman bambu ini selama 15 tahun."<br><br>
+    Pertanyaan lanjutan yang paling relevan untuk menggali informasi proses pembuatan kerajinan adalah ....`,
+    options: [
+      `"Siapa nama lengkap adik bungsu Bapak?"`,
+      `"Bagaimana tahapan proses pembuatan anyaman bambu dari awal hingga siap dijual, Pak?"`,
+      `"Berapa jumlah kendaraan yang lewat di depan rumah Bapak?"`,
+      `"Kapan Bapak pertama kali pindah ke desa ini?"`
+    ],
+    answer: 1,
+    explanation: `Pertanyaan tentang tahapan proses pembuatan anyaman bambu relevan untuk memperdalam topik usaha kerajinan narasumber.`
+  },
+  {
+    num: 20, type: 'PG', element: 'Menulis', topic: 'Laporan Hasil Wawancara',
+    text: `Perhatikan kutipan wawancara berikut:<br>
+    <b>Pewawancara:</b> "Apa rahasia agar tanaman cabai di kebun Ibu tumbuh subur?"<br>
+    <b>Bu Tini:</b> "Tanaman cabai harus disiram pagi dan sore hari serta diberi pupuk kompos setiap dua minggu sekali."<br><br>
+    Kalimat laporan hasil wawancara yang paling tepat berdasarkan informasi narasumber adalah ....`,
+    options: [
+      `Bu Tini menjual cabai segar di pasar setiap dua minggu sekali.`,
+      `Menurut Bu Tini, agar tumbuh subur, tanaman cabai perlu disiram pagi dan sore hari serta diberi pupuk kompos setiap dua minggu sekali.`,
+      `Pewawancara menyiram tanaman cabai milik Bu Tini setiap pagi.`,
+      `Tanaman cabai tidak memerlukan pupuk kompos agar berbuah lebat.`
+    ],
+    answer: 1,
+    explanation: `Kalimat laporan menyajikan kembali isi informasi dari Bu Tini secara akurat dengan bahasa baku dan tidak langsung.`
+  },
+
+  // === ISIAN SINGKAT (Nomor 21 - 35) ===
+  {
+    num: 21, type: 'Isian', element: 'Membaca & Memirsa', topic: 'Tokoh dan Penokohan',
+    text: `Bacalah ilustrasi peristiwa berikut:<br>
+    <i>"Meskipun hujan rintik-rintik dan jalanan licin, Bagas tetap membantu nenek menyeberangkan barang belanjaannya sampai ke teras rumah."</i><br><br>
+    Sifat tokoh Bagas berdasarkan tindakan tersebut adalah ....`,
+    fields: [{ label: 'Sifat tokoh Bagas:', accepted: ['penolong', 'suka menolong', 'baik hati', 'peduli', 'dermawan'] }],
+    explanation: `Tindakan membantu nenek menyeberangkan barang belanjaan menunjukkan sifat <b>penolong</b> dan <b>peduli</b>.`
+  },
+  {
+    num: 22, type: 'Isian', element: 'Menulis', topic: 'Imbuhan me-',
+    text: `Lengkapilah kalimat rumpang berikut dengan kata berimbuhan <b>me-</b> dari kata dasar <b>(tulis)</b>:<br>
+    <i>"Rani sedang ... surat undangan ulang tahun untuk teman-teman sekelasnya."</i>`,
+    fields: [{ label: 'Kata berimbuhan me- yang tepat:', accepted: ['menulis'] }],
+    explanation: `Imbuhan <i>me- + tulis</i> mengalami peluluhan huruf <i>t</i> menjadi <b>menulis</b>.`
+  },
+  {
+    num: 23, type: 'Isian', element: 'Membaca & Memirsa', topic: 'Struktur Teks Narasi',
+    text: `Pada bagian akhir teks narasi, tokoh utama berhasil mengatasi konflik dan menemukan jalan keluar atas masalahnya. Bagian struktur teks narasi tersebut dinamakan ....`,
+    fields: [{ label: 'Nama bagian struktur teks narasi:', accepted: ['resolusi'] }],
+    explanation: `Bagian penyelesaian masalah atau akhir konflik dalam teks narasi disebut <b>resolusi</b>.`
+  },
+  {
+    num: 24, type: 'Isian', element: 'Membaca & Memirsa', topic: 'Jenis Kalimat',
+    text: `Perhatikan kalimat berikut:<br>
+    <i>"Tutuplah pintu kelas dengan perlahan agar tidak menimbulkan suara bising!"</i><br><br>
+    Berdasarkan tujuannya, kalimat tersebut termasuk jenis kalimat ....`,
+    fields: [{ label: 'Jenis kalimat berdasarkan fungsinya:', accepted: ['perintah', 'kalimat perintah', 'imperatif'] }],
+    explanation: `Kalimat yang berisi suruhan atau permintaan kepada orang lain untuk melakukan sesuatu disebut <b>kalimat perintah</b>.`
+  },
+  {
+    num: 25, type: 'Isian', element: 'Membaca & Memirsa', topic: 'Makna Kata',
+    text: `Perhatikan kalimat berikut:<br>
+    <i>"Para warga melakukan kegiatan <b>reboisasi</b> di lereng bukit yang gundul agar tidak terjadi tanah longsor."</i><br><br>
+    Makna kata <b>reboisasi</b> sesuai konteks kalimat tersebut adalah ....`,
+    fields: [{ label: 'Makna kata reboisasi:', keywords: ['penanaman kembali', 'menanam pohon', 'hutan', 'penghijauan'] }],
+    explanation: `<b>Reboisasi</b> bermakna penanaman kembali hutan atau lahan gundul dengan pepohonan (penghijauan).`
+  },
+  {
+    num: 26, type: 'Isian', element: 'Membaca & Memirsa', topic: 'Teks Diskusi',
+    text: `Dalam kegiatan diskusi kelas, pendapat yang mendukung suatu gagasan disebut argumen pro, sedangkan pendapat yang menentang atau berlawanan disebut argumen ....`,
+    fields: [{ label: 'Istilah pendapat yang berlawanan:', accepted: ['kontra', 'argumen kontra'] }],
+    explanation: `Pendapat yang berlawanan atau tidak setuju dalam teks diskusi disebut pendapat/argumen <b>kontra</b>.`
+  },
+  {
+    num: 27, type: 'Isian', element: 'Menulis', topic: 'Wawancara',
+    text: `Sebelum melakukan wawancara dengan narasumber, pewawancara perlu menyusun perangkat utama berupa daftar ....`,
+    fields: [{ label: 'Perangkat yang disiapkan sebelum wawancara:', accepted: ['pertanyaan', 'daftar pertanyaan', 'pedoman wawancara'] }],
+    explanation: `Sebelum wawancara dimulai, pewawancara wajib menyiapkan <b>daftar pertanyaan</b> (pedoman wawancara) yang sesuai topik.`
+  },
+  {
+    num: 28, type: 'Isian', element: 'Berbicara', topic: 'Wawancara',
+    text: `Dalam kegiatan wawancara, orang yang mengajukan pertanyaan disebut pewawancara, sedangkan pihak yang memberi jawaban atau informasi disebut ....`,
+    fields: [{ label: 'Istilah pihak pemberi informasi:', accepted: ['narasumber', 'informan'] }],
+    explanation: `Pihak yang menjadi sumber informasi dan menjawab pertanyaan pewawancara disebut <b>narasumber</b>.`
+  },
+  {
+    num: 29, type: 'Isian', element: 'Membaca & Memirsa', topic: 'Ungkapan',
+    text: `Perhatikan kalimat berikut:<br>
+    <i>"Meskipun menjadi juara pertama olimpiade sains, Farhan tetap <b>rendah hati</b> kepada semua temannya."</i><br><br>
+    Makna ungkapan <b>rendah hati</b> pada kalimat tersebut adalah ....`,
+    fields: [{ label: 'Makna ungkapan rendah hati:', accepted: ['tidak sombong', 'tidak angkuh', 'sopan', 'bersahaja'] }],
+    explanation: `Ungkapan <b>rendah hati</b> bermakna <b>tidak sombong</b> atau tidak angkuh.`
+  },
+  {
+    num: 30, type: 'Isian', element: 'Membaca & Memirsa', topic: 'Penggunaan Kamus',
+    text: `Perhatikan urutan kata berikut berdasarkan kamus:<br>
+    <b>baca – buku – batu – bumi</b><br><br>
+    Kata yang letaknya <b>tidak sesuai dengan urutan alfabetis</b> adalah ....`,
+    fields: [{ label: 'Kata yang tidak sesuai urutan alfabetis:', accepted: ['buku', 'batu'] }],
+    explanation: `Urutan alfabetis yang benar adalah <i>baca – batu – buku – bumi</i> (karena huruf ketiga <b>t</b> mendahului <b>k</b> pada posisi kedua, sehingga kata <b>buku</b> mendahului <b>batu</b> adalah keliru).`
+  },
+  {
+    num: 31, type: 'Isian', element: 'Membaca & Memirsa', topic: 'Kata Dasar',
+    text: `Kata <b>"menari"</b> terbentuk dari imbuhan <i>me-</i> dan kata asal <b>"tari"</b>. Istilah untuk kata asal yang belum mendapat imbuhan disebut kata ....`,
+    fields: [{ label: 'Istilah untuk kata asal:', accepted: ['dasar', 'kata dasar'] }],
+    explanation: `Kata asal yang belum mendapat imbuhan, pengulangan, atau pemajemukan disebut <b>kata dasar</b>.`
+  },
+  {
+    num: 32, type: 'Isian', element: 'Menulis', topic: 'Kelas Kata (Adjektiva)',
+    text: `Perhatikan kalimat deskriptif berikut:<br>
+    <i>"Air di telaga pegunungan itu tampak sangat <b>jernih</b> dan terasa <b>sejuk</b>."</i><br><br>
+    Kata <b>jernih</b> dan <b>sejuk</b> termasuk ke dalam kelas kata ....`,
+    fields: [{ label: 'Nama kelas kata tersebut:', accepted: ['kata sifat', 'adjektiva', 'sifat'] }],
+    explanation: `Kata yang menyatakan sifat atau keadaan suatu benda (<i>jernih, sejuk</i>) disebut <b>kata sifat (adjektiva)</b>.`
+  },
+  {
+    num: 33, type: 'Isian', element: 'Membaca & Memirsa', topic: 'Teks Deskripsi',
+    text: `Perhatikan dua contoh tulisan berikut:<br>
+    <b>Tulisan A:</b> Langkah pertama membuat teh manis adalah menyiapkan gelas, kantong teh, gula, dan air hangat.<br>
+    <b>Tulisan B:</b> Bunga melati di halaman rumahku memiliki kelopak putih mungil dengan aroma wangi yang semerbak di pagi hari.<br><br>
+    Tulisan yang sesuai dengan tujuan <b>teks deskripsi</b> adalah ....`,
+    fields: [{ label: 'Tulisan yang sesuai teks deskripsi (Tulisan A / Tulisan B):', accepted: ['tulisan b', 'b'] }],
+    explanation: `<b>Tulisan B</b> menggambarkan ciri fisik dan aroma objek secara rinci (teks deskripsi), sedangkan Tulisan A berisi langkah-langkah (teks prosedur).`
+  },
+  {
+    num: 34, type: 'Isian', element: 'Membaca & Memirsa', topic: 'Ide Pokok dan Kalimat Penjelas',
+    text: `Bacalah paragraf berikut dengan teliti!<br>
+    <i>"(1) Olahraga secara teratur sangat bermanfaat bagi kesehatan tubuh. (2) Dengan berolahraga, jantung memompa darah lebih lancar dan otot menjadi kuat. (3) Kemarin ibu membeli buah jeruk di pasar tradisional. (4) Selain itu, olahraga juga meningkatkan daya tahan tubuh agar tidak mudah sakit."</i><br><br>
+    Nomor kalimat yang <b>tidak mendukung ide pokok</b> paragraf tersebut adalah kalimat nomor ....`,
+    fields: [{ label: 'Nomor kalimat yang sumbang:', accepted: ['3', '(3)', 'kalimat 3', 'nomor 3'] }],
+    explanation: `Ide pokok paragraf membahas manfaat olahraga, sehingga kalimat nomor <b>(3)</b> tentang ibu membeli jeruk tidak mendukung ide pokok.`
+  },
+  {
+    num: 35, type: 'Isian', element: 'Membaca & Memirsa', topic: 'Penggunaan Kamus dan Kelas Kata',
+    text: `Perhatikan pernyataan berikut:<br>
+    <i>"Dalam Kamus Besar Bahasa Indonesia (KBBI), huruf miring <b>v</b> di samping lema menunjukkan bahwa kata tersebut termasuk kelas kata kerja (verba)."</i><br><br>
+    Tuliskan penilaianmu apakah pernyataan tersebut <b>Benar</b> atau <b>Salah</b>!`,
+    fields: [{ label: 'Penilaian kebenaran pernyataan (Benar / Salah):', accepted: ['benar'] }],
+    explanation: `Pernyataan tersebut <b>Benar</b>, karena singkatan <i><b>v</b></i> dalam KBBI merupakan penanda kelas kata <b>verba (kata kerja)</b>.`
+  },
+
+  // === URAIAN (Nomor 36 - 40) ===
+  {
+    num: 36, type: 'Uraian', element: 'Menulis', topic: 'Imbuhan me- dan ber-',
+    text: `Ubahlah dua kata dasar berikut menjadi kata berimbuhan yang tepat, lalu gunakan masing-masing dalam sebuah kalimat lengkap!<br>
+    a. Kata dasar <b>sapu</b> + imbuhan <b>me-</b><br>
+    b. Kata dasar <b>main</b> + imbuhan <b>ber-</b>`,
+    fields: [
+      { label: 'a. Kalimat menggunakan kata "menyapu":', keywords: ['menyapu'] },
+      { label: 'b. Kalimat menggunakan kata "bermain":', keywords: ['bermain'] }
+    ],
+    explanation: `a. <i>me- + sapu = <b>menyapu</b></i> → Contoh kalimat: <b>Siti menyapu halaman rumah setiap pagi.</b><br>b. <i>ber- + main = <b>bermain</b></i> → Contoh kalimat: <b>Anak-anak bermain layang-layang di lapangan.</b>`
+  },
+  {
+    num: 37, type: 'Uraian', element: 'Membaca & Memirsa', topic: 'Paragraf dan Ide Pokok',
+    text: `Bacalah paragraf berikut dengan saksama!<br>
+    <div class="reading-box" style="margin:8px 0;">Pohon bakau di pesisir pantai memiliki peran penting bagi lingkungan. Akar pohon bakau yang kokoh mampu menahan hempasan ombak sehingga mencegah abrasi pantai. Selain itu, hutan bakau juga menjadi tempat tinggal berbagai jenis ikan kecil, kepiting, dan burung pantai.</div>
+    Analisislah paragraf tersebut dengan mengisi 3 kotak berikut:<br>
+    1. Letak kalimat utama (awal / akhir paragraf)<br>
+    2. Jenis paragraf berdasarkan letak kalimat utama (deduktif / induktif)<br>
+    3. Rumusan ide pokok paragraf`,
+    fields: [
+      { label: '1. Letak kalimat utama:', accepted: ['awal', 'awal paragraf', 'kalimat pertama', 'di awal', 'di awal paragraf'] },
+      { label: '2. Jenis paragraf:', accepted: ['deduktif', 'paragraf deduktif'] },
+      { label: '3. Rumusan ide pokok paragraf:', keywords: ['bakau', 'peran', 'manfaat', 'pesisir', 'pantai', 'lingkungan'] }
+    ],
+    explanation: `1. Letak kalimat utama: <b>Awal paragraf</b>.<br>2. Jenis paragraf: <b>Paragraf deduktif</b>.<br>3. Ide pokok: <b>Peran penting pohon bakau di pesisir pantai bagi lingkungan.</b>`
+  },
+  {
+    num: 38, type: 'Uraian', element: 'Menulis', topic: 'Teks Diskusi',
+    text: `Susunlah sebuah <b>teks diskusi singkat</b> mengenai isu: <b>"Penggunaan Gawai (HP) bagi Siswa Sekolah Dasar"</b> dengan melengkapi 4 bagian struktur teks diskusi pada kotak berikut!`,
+    fields: [
+      { label: '1. Pengenalan Isu:', keywords: ['gawai', 'hp', 'ponsel', 'siswa', 'anak', 'penggunaan'] },
+      { label: '2. Argumen Pro (Mendukung beserta alasan):', keywords: ['belajar', 'informasi', 'membantu', 'ilmu', 'komunikasi', 'positif', 'bermanfaat', 'setuju'] },
+      { label: '3. Argumen Kontra (Menentang beserta alasan):', keywords: ['mata', 'waktu', 'malas', 'game', 'bermain', 'dampak', 'negatif', 'kecanduan', 'lupa'] },
+      { label: '4. Simpulan / Saran:', keywords: ['bijak', 'batas', 'waktu', 'orang tua', 'pendampingan', 'sebaiknya', 'atur'] }
+    ],
+    explanation: `<b>1. Pengenalan Isu:</b> Penggunaan gawai (HP) di kalangan siswa SD kini semakin sering dijumpai.<br><b>2. Argumen Pro:</b> Sebagian orang setuju karena gawai memudahkan siswa mencari materi belajar dan berkomunikasi dengan orang tua.<br><b>3. Argumen Kontra:</b> Namun, pihak lain menilai gawai dapat membuat anak malas belajar dan merusak kesehatan mata jika digunakan berlebihan.<br><b>4. Simpulan:</b> Penggunaan gawai bagi siswa SD sebaiknya dibatasi waktunya dan selalu didampingi orang tua.`
+  },
+  {
+    num: 39, type: 'Uraian', element: 'Berbicara', topic: 'Wawancara',
+    text: `Kamu mendapat tugas mewawancarai <b>Petugas Perpustakaan Sekolah</b> dengan tujuan mengetahui <b>cara merawat buku agar tidak cepat rusak</b>.<br><br>
+    Tuliskan 1 pertanyaan wawancara yang relevan beserta alasan mengapa pertanyaan tersebut penting diajukan!`,
+    fields: [
+      { label: '1. Pertanyaan wawancara yang diajukan:', keywords: ['bagaimana', 'apa', 'cara', 'merawat', 'buku', 'rusak', 'robek'] },
+      { label: '2. Alasan pemilihan pertanyaan tersebut:', keywords: ['mengetahui', 'informasi', 'merawat', 'awet', 'tahan', 'rusak', 'siswa', 'menjaga'] }
+    ],
+    explanation: `1. <b>Pertanyaan:</b> "Bagaimana cara merawat buku perpustakaan agar tetap awet dan tidak mudah rusak, Bu?"<br>2. <b>Alasan:</b> Pertanyaan ini menggali informasi praktis langsung dari petugas agar siswa dapat menjaga kondisi buku tetap baik.`
+  },
+  {
+    num: 40, type: 'Uraian', element: 'Menulis', topic: 'Menulis Tegak Bersambung',
+    text: `Perhatikan kalimat berikut:<br>
+    <b>"Siswa kelas empat rajin membaca buku di perpustakaan."</b><br><br>
+    Tuliskan kembali kalimat tersebut dengan rapi, memperhatikan huruf kapital di awal kalimat, dan tanda titik di akhir kalimat! (Pratinjau tulisan tegak bersambung akan tampil otomatis di bawah kotak ketikanmu)`,
+    cursiveMode: true,
+    fields: [
+      { label: 'Tuliskan kembali kalimat dengan tepat:', accepted: ['siswa kelas empat rajin membaca buku di perpustakaan.'] }
+    ],
+    explanation: `Penulisan kalimat yang tepat diawali huruf kapital <b>S</b> dan diakhiri tanda titik (<b>.</b>):<br><div class="cursive-preview">Siswa kelas empat rajin membaca buku di perpustakaan.</div>`
+  }
+];
+
+let state = {
+  nama: '',
+  kelas: '',
+  currentIdx: 0,
+  answers: {},
+  evaluated: {},
+  timeLeft: 120 * 60,
+  timerId: null
+};
+
+function startQuiz() {
+  const nama = document.getElementById('input-nama').value.trim();
+  const kelas = document.getElementById('input-kelas').value.trim();
+  if (!nama || !kelas) {
+    document.getElementById('start-error').style.display = 'block';
+    return;
+  }
+  state.nama = nama;
+  state.kelas = kelas;
+  document.getElementById('screen-start').classList.add('hidden');
+  document.getElementById('screen-exam').classList.remove('hidden');
+  document.getElementById('bottom-nav').classList.remove('hidden');
+  document.getElementById('disp-student').textContent = `${nama} • Kelas ${kelas}`;
+  buildMap();
+  renderQuestion();
+  startTimer();
+}
+
+function startTimer() {
+  updateTimerUI();
+  state.timerId = setInterval(() => {
+    state.timeLeft--;
+    updateTimerUI();
+    if (state.timeLeft <= 0) {
+      clearInterval(state.timerId);
+      submitQuiz();
+    }
+  }, 1000);
+}
+
+function updateTimerUI() {
+  const h = Math.floor(state.timeLeft / 3600);
+  const m = Math.floor((state.timeLeft % 3600) / 60);
+  const s = state.timeLeft % 60;
+  const el = document.getElementById('timer-display');
+  el.textContent = `⏱️ ${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+  if (state.timeLeft <= 300) el.classList.add('urgent');
+}
+
+function buildMap() {
+  const grid = document.getElementById('map-grid');
+  grid.innerHTML = questions.map((q, idx) => {
+    let cls = 'map-btn';
+    if (idx === state.currentIdx) cls += ' active';
+    if (state.evaluated[idx] === true) cls += ' answered-correct';
+    else if (state.evaluated[idx] === false) cls += ' answered-wrong';
+    return `<button class="${cls}" onclick="goToQuestion(${idx})">${q.num}</button>`;
+  }).join('');
+  const answeredCount = Object.keys(state.evaluated).length;
+  document.getElementById('disp-progress').textContent = `Terjawab: ${answeredCount} / ${questions.length}`;
+}
+
+function toggleMap() {
+  document.getElementById('question-map-card').classList.toggle('hidden');
+}
+
+function goToQuestion(idx) {
+  state.currentIdx = idx;
+  renderQuestion();
+  buildMap();
+}
+
+function prevQuestion() {
+  if (state.currentIdx > 0) goToQuestion(state.currentIdx - 1);
+}
+
+function nextQuestion() {
+  if (state.currentIdx < questions.length - 1) goToQuestion(state.currentIdx + 1);
+}
+
+function renderQuestion() {
+  const idx = state.currentIdx;
+  const q = questions[idx];
+  const card = document.getElementById('question-card');
+  const isEvaluated = idx in state.evaluated;
+  const isCorrect = state.evaluated[idx];
+
+  const typeLabel = q.type === 'PG' ? 'Pilihan Ganda' :
+                    q.type === 'Isian' ? 'Isian Singkat' : 'Uraian';
+
+  let bodyHTML = `
+    <div class="q-header">
+      <div style="display:flex; gap:6px; align-items:center; flex-wrap:wrap;">
+        <span class="q-num-badge">Soal No. ${q.num}</span>
+        <span class="q-type-badge">${typeLabel}</span>
+      </div>
+      <span class="q-elem-badge">${q.element}</span>
+    </div>
+    <div style="font-size:0.84rem; color:#64748b; font-weight:700; margin-bottom:8px;">Materi Pokok: ${q.topic}</div>
+    <div class="q-text">${q.text}</div>
+  `;
+
+  if (q.stimulus) {
+    bodyHTML += `<div class="stimulus-box">${q.stimulus}</div>`;
+  }
+
+  if (q.type === 'PG') {
+    const letters = ['A', 'B', 'C', 'D'];
+    const userAns = state.answers[idx];
+    bodyHTML += `<div class="options-list">`;
+    q.options.forEach((opt, oIdx) => {
+      let cls = 'option-item';
+      if (userAns === oIdx) cls += ' selected';
+      if (isEvaluated) {
+        if (oIdx === q.answer) cls += ' correct-opt';
+        else if (userAns === oIdx && oIdx !== q.answer) cls += ' wrong-opt';
+      }
+      bodyHTML += `
+        <div class="${cls}" onclick="selectPG(${idx}, ${oIdx})">
+          <div class="opt-marker">${letters[oIdx]}</div>
+          <div class="opt-label-text">${opt}</div>
+        </div>`;
+    });
+    bodyHTML += `</div>`;
+  } else {
+    const savedVals = state.answers[idx] || q.fields.map(() => '');
+    bodyHTML += `<div class="input-boxes-wrap">`;
+    q.fields.forEach((f, fIdx) => {
+      const inpId = `inp-${idx}-${fIdx}`;
+      if (q.type === 'Uraian' || (f.keywords && !f.accepted)) {
+        bodyHTML += `
+          <div class="sub-input-group">
+            <label class="sub-input-label" for="${inpId}">${f.label}</label>
+            <textarea id="${inpId}" class="answer-textarea"
+                      oninput="saveTextInput(${idx}, ${fIdx}, this.value)"
+                      placeholder="Tuliskan jawabanmu di sini...">${savedVals[fIdx] || ''}</textarea>
+            ${q.cursiveMode ? `<div style="font-size:0.8rem; color:#64748b; margin-top:6px; font-weight:700;">Pratinjau Huruf Tegak Bersambung:</div><div id="cursive-prev-${idx}-${fIdx}" class="cursive-preview">${savedVals[fIdx] || ''}</div>` : ''}
+          </div>`;
+      } else {
+        bodyHTML += `
+          <div class="sub-input-group">
+            <label class="sub-input-label" for="${inpId}">${f.label}</label>
+            <input type="text" id="${inpId}" class="answer-input" value="${savedVals[fIdx] || ''}"
+                   oninput="saveTextInput(${idx}, ${fIdx}, this.value)"
+                   placeholder="Ketik jawaban di sini...">
+          </div>`;
+      }
+    });
+    bodyHTML += `</div>
+      <button class="btn btn-success" style="margin-top:12px; width:100%;" onclick="checkTextAnswer(${idx})">✔️ Periksa Jawaban</button>`;
+  }
+
+  if (isEvaluated) {
+    bodyHTML += `
+      <div class="feedback-box ${isCorrect ? 'feedback-correct' : 'feedback-wrong'}">
+        <div class="feedback-title">${isCorrect ? '✅ JAWABAN BENAR' : '❌ JAWABAN SALAH'}</div>
+        <div class="feedback-exp"><strong>Pembahasan:</strong><br>${q.explanation}</div>
+      </div>`;
+  }
+
+  card.innerHTML = bodyHTML;
+  document.getElementById('btn-prev').disabled = idx === 0;
+  document.getElementById('btn-prev').style.opacity = idx === 0 ? '0.5' : '1';
+  document.getElementById('btn-next').disabled = idx === questions.length - 1;
+  document.getElementById('btn-next').style.opacity = idx === questions.length - 1 ? '0.5' : '1';
+}
+
+function selectPG(qIdx, oIdx) {
+  state.answers[qIdx] = oIdx;
+  const isCorrect = oIdx === questions[qIdx].answer;
+  state.evaluated[qIdx] = isCorrect;
+  playSound(isCorrect);
+  renderQuestion();
+  buildMap();
+}
+
+function saveTextInput(qIdx, fIdx, val) {
+  if (!state.answers[qIdx]) state.answers[qIdx] = questions[qIdx].fields.map(() => '');
+  state.answers[qIdx][fIdx] = val;
+  const prevEl = document.getElementById(`cursive-prev-${qIdx}-${fIdx}`);
+  if (prevEl) prevEl.textContent = val;
+}
+
+function normalizeStr(s) {
+  return String(s || '').toLowerCase().trim().replace(/\s+/g, ' ');
+}
+
+function checkTextAnswer(qIdx) {
+  const q = questions[qIdx];
+  const vals = state.answers[qIdx] || [];
+  if (vals.some(v => !v || !v.trim())) {
+    alert('Harap lengkapi semua kotak jawaban terlebih dahulu!');
+    return;
+  }
+
+  const isCorrect = q.fields.every((f, i) => {
+    const rawVal = String(vals[i] || '').trim();
+    const userVal = normalizeStr(rawVal);
+    if (q.cursiveMode) {
+      return rawVal === 'Siswa kelas empat rajin membaca buku di perpustakaan.';
+    }
+    if (f.accepted) {
+      return f.accepted.some(acc => normalizeStr(acc) === userVal);
+    } else if (f.keywords) {
+      return userVal.length >= 3 && f.keywords.some(kw => userVal.includes(kw.toLowerCase()));
+    }
+    return false;
+  });
+
+  state.evaluated[qIdx] = isCorrect;
+  playSound(isCorrect);
+  renderQuestion();
+  buildMap();
+}
+
+function openConfirmModal() {
+  const answered = Object.keys(state.evaluated).length;
+  const remaining = questions.length - answered;
+  document.getElementById('modal-unanswered-info').textContent =
+    remaining > 0 ? `Masih ada ${remaining} soal yang belum diperiksa/dijawab.` : `Semua 40 soal sudah dikerjakan dengan baik!`;
+  document.getElementById('confirm-modal').classList.add('show');
+}
+
+function closeConfirmModal() {
+  document.getElementById('confirm-modal').classList.remove('show');
+}
+
+function submitQuiz() {
+  closeConfirmModal();
+  if (state.timerId) clearInterval(state.timerId);
+
+  let correctCount = 0;
+  questions.forEach((q, idx) => {
+    if (state.evaluated[idx] === true) correctCount++;
+  });
+  const wrongCount = questions.length - correctCount;
+  const score = Math.round((correctCount / questions.length) * 100);
+
+  document.getElementById('screen-exam').classList.add('hidden');
+  document.getElementById('bottom-nav').classList.add('hidden');
+  document.getElementById('screen-result').classList.remove('hidden');
+
+  document.getElementById('res-identity').textContent = `${state.nama} • Kelas ${state.kelas}`;
+  document.getElementById('res-score').textContent = score;
+  document.getElementById('res-correct').textContent = correctCount;
+  document.getElementById('res-wrong').textContent = wrongCount;
+}
+
+function toggleFullReview() {
+  const cont = document.getElementById('full-review-container');
+  cont.classList.toggle('hidden');
+  if (!cont.classList.contains('hidden') && !cont.innerHTML) {
+    cont.innerHTML = `<h3 style="color:#5b21b6; margin-bottom:12px;">Pembahasan Lengkap 40 Soal</h3>` +
+      questions.map((q, idx) => {
+        const ok = state.evaluated[idx] === true;
+        return `
+          <div style="border:2px solid ${ok ? '#6ee7b7' : '#fca5a5'}; background:${ok ? '#f0fdf4' : '#fef2f2'}; border-radius:14px; padding:12px; margin-bottom:12px;">
+            <div style="font-weight:800; color:${ok ? '#065f46' : '#991b1b'}; margin-bottom:4px;">
+              No. ${q.num} (${q.type} • ${q.element}) — ${ok ? '✅ BENAR' : '❌ SALAH / BELUM DIJAWAB'}
+            </div>
+            <div style="font-size:0.95rem; font-weight:600; margin-bottom:6px;">${q.text}</div>
+            ${q.stimulus ? `<div class="stimulus-box">${q.stimulus}</div>` : ''}
+            <div style="font-size:0.92rem; background:#fff; padding:9px 11px; border-radius:10px; border:1px solid #e2e8f0;">
+              <strong>Pembahasan:</strong><br>${q.explanation}
+            </div>
+          </div>`;
+      }).join('');
+  }
+}
+</script>
+</body>
+</html>
